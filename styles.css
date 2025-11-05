@@ -3,12 +3,12 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4; /* Fondo Gris Claro */
+    background-color: #C5EFD3; /* Fondo: Menta Claro */
     color: #333;
 }
 
 h1, h2, h3 {
-    color: #0056b3; /* Azul de Marca - Más Oscuro */
+    color: #00635B; /* Color Principal: Verde Oscuro/Teal */
 }
 
 /* SECCIÓN HERO (GANCHO) */
@@ -16,7 +16,7 @@ h1, h2, h3 {
     background-color: #ffffff;
     padding: 60px 20px;
     text-align: center;
-    border-bottom: 5px solid #007bff; /* Línea de Acción Azul */
+    border-bottom: 5px solid #EA7644; /* Línea de Acción: Naranja */
 }
 
 .hero-section h1 {
@@ -38,12 +38,12 @@ h1, h2, h3 {
 .video-container {
     max-width: 800px;
     margin: 20px auto;
-    background-color: #000; /* Fondo oscuro para el video */
+    background-color: #000;
 }
 
 .video-container iframe {
     width: 100%;
-    min-height: 400px; /* Asegura un buen tamaño en escritorio */
+    min-height: 400px;
     display: block;
 }
 
@@ -78,7 +78,7 @@ h1, h2, h3 {
     padding: 30px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    flex: 1; /* Permite que las tarjetas se expandan */
+    flex: 1;
     max-width: 450px;
 }
 
@@ -88,12 +88,12 @@ h1, h2, h3 {
 }
 
 .product-card strong {
-    color: #0056b3; /* Destacar las frases clave dentro del texto */
+    color: #00635B; /* Destacar las frases clave con Color Principal */
 }
 
 .price-tag {
     font-size: 1.4em;
-    color: #e63946; /* Precio Destacado */
+    color: #EA7644; /* Precio Destacado: Naranja */
     font-weight: bold;
     margin: 15px 0;
 }
@@ -105,11 +105,11 @@ h1, h2, h3 {
 
 /* Detalles de color en las tarjetas */
 .transformation-card {
-    border-top: 8px solid #007bff; /* Azul de Acción */
+    border-top: 8px solid #EA7644; /* Naranja (Acción) para el Curso Grupal */
 }
 
 .advisory-card {
-    border-top: 8px solid #0056b3; /* Azul de Marca */
+    border-top: 8px solid #00635B; /* Teal (Marca) para la Asesoría 1:1 */
 }
 
 /* ESTILOS DE BOTONES CTA */
@@ -121,33 +121,33 @@ h1, h2, h3 {
     text-decoration: none;
     font-weight: bold;
     transition: background-color 0.3s ease;
-    width: 100%; /* El botón ocupa todo el ancho de la tarjeta */
-    box-sizing: border-box; /* Asegura que el padding no desborde */
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .cta-button.primary {
-    background-color: #007bff; /* Color Principal de Acción */
+    background-color: #EA7644; /* Color Principal de Acción: Naranja */
     color: white;
 }
 
 .cta-button.secondary {
-    background-color: #0056b3; /* Color de Marca */
+    background-color: #00635B; /* Color de Marca: Teal */
     color: white;
 }
 
 .cta-button.primary:hover {
-    background-color: #0056b3;
+    background-color: #00635B; /* Hover a Teal */
 }
 
 .cta-button.secondary:hover {
-    background-color: #007bff;
+    background-color: #EA7644; /* Hover a Naranja */
 }
 
 /* SECCIÓN DE TESTIMONIOS EN VIDEO */
 .testimonials-section {
     padding: 50px 20px;
     text-align: center;
-    background-color: #f4f4f4; /* Fondo para contraste */
+    background-color: #f4f4f4; /* Mantiene un fondo claro de contraste */
 }
 
 .video-grid-container {
@@ -170,14 +170,13 @@ h1, h2, h3 {
 
 .testimonial-video-card h3 {
     font-size: 1.1em;
-    color: #007bff; /* Tono de Bettering */
+    color: #00635B; /* Tono de Bettering */
 }
 
-/* Contenedor del video para mantener la proporción 16:9 */
 .video-container-small {
     position: relative;
     width: 100%;
-    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    padding-bottom: 56.25%; 
     height: 0;
     margin-top: 15px;
 }
@@ -208,7 +207,7 @@ h1, h2, h3 {
 }
 
 .faq-item h3 {
-    color: #0056b3; /* Color de marca */
+    color: #00635B; /* Color de marca */
     font-size: 1.2em;
     margin-top: 0;
 }
@@ -229,7 +228,7 @@ footer {
 /* ADAPTACIÓN MÓVIL (Responsive Design) */
 @media (max-width: 768px) {
     .product-cards-container {
-        flex-direction: column; /* Apila las tarjetas en vertical en móviles */
+        flex-direction: column;
         gap: 20px;
     }
     
@@ -238,7 +237,7 @@ footer {
     }
     
     .video-container iframe {
-        min-height: 250px; /* Ajuste para pantallas pequeñas */
+        min-height: 250px;
     }
 
     .video-grid-container {
